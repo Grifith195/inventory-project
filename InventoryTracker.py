@@ -7,3 +7,6 @@ class InventoryTracker:
 
     def checkStockLevel(self, item):
         return self.inventory.get(item, 0)
+    def alertLowStock(self, item):
+    if self.inventory.get(item, 0) < 5:
+        return "Low stock alert!"
